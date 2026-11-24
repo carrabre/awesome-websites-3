@@ -2,11 +2,11 @@ Awesome websites
 ================
 
 * https://makeityourself.org/ A digital book that showcases over 1000 useful DIY projects to build. 
-* https://507movements.com/ Book on mechanical movements, with animation for many of them.
 * https://untools.co/ Tools for better thinking. Categorized under: Systems thinking, Decision making, Problem solving, Communication
 * https://www.mcmaster.com/ Ultra fast website that showcases many products, all in a very navigatable fashion.
 * http://textfiles.com/ Text files from the 1980's and 1990's hackers and BBS culture
-* https://hacker-recommended-books.vercel.app/
+* https://hacker-recommended-books.vercel.app/ Books recommended on Hacker news
+* https://hacker-tube.org/ Youtube videos recommended on Hacker news
 
 Archives
 --------
@@ -33,8 +33,12 @@ Magazines
 
 * https://solar.lowtechmagazine.com
 
-Programming
------------
+Technology
+----------
+
+* https://techlashed.org Explore how societies—from Ancient Greece to the AI age—worried how new inventions would erode morality, upend jobs, or doom humanity.
+
+### Programming
 
 * https://www.patterns.dev/
 * https://refactoring.guru/
@@ -45,7 +49,7 @@ Databases
 * https://catholic-hierarchy.org/
 * https://programminglanguages.co 
 * https://www.productchart.com/
-
+* https://507movements.com/ Book on mechanical movements, with animation for many of them.
 
 Rules
 -----
